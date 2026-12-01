@@ -2,7 +2,7 @@
 
 released at 2026-01-22 19:02:03 KST
 
-updated at 2026-11-25 08:03:32 KST
+updated at 2026-12-01 05:52:47 KST
 
 |[Nginx](https://velog.io/tags/Nginx)|[code-server](https://velog.io/tags/code-server)|[devops](https://velog.io/tags/devops)|[docker](https://velog.io/tags/docker)|[https](https://velog.io/tags/https)|[ssl](https://velog.io/tags/ssl)|
 |----|----|----|----|----|----|

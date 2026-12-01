@@ -2,7 +2,7 @@
 
 released at 2026-11-20 14:54:40 KST
 
-updated at 2026-11-29 13:40:53 KST
+updated at 2026-12-01 13:10:08 KST
 
 |[boj](https://velog.io/tags/boj)|[백준](https://velog.io/tags/백준)|
 |----|----|
