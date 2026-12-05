@@ -2,7 +2,7 @@
 
 released at 2024-05-29 21:30:44 KST
 
-updated at 2026-12-04 17:12:02 KST
+updated at 2026-12-06 05:06:18 KST
 
 |[code-server](https://velog.io/tags/code-server)|[extension](https://velog.io/tags/extension)|[vscode](https://velog.io/tags/vscode)|
 |----|----|----|
