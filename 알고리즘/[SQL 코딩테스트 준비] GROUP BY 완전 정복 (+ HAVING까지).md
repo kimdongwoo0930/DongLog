@@ -2,7 +2,7 @@
 
 released at 2026-02-20 19:27:51 KST
 
-updated at 2026-11-18 01:07:53 KST
+updated at 2026-12-04 05:36:45 KST
 
 |[groupby](https://velog.io/tags/groupby)|[mysql](https://velog.io/tags/mysql)|[sql](https://velog.io/tags/sql)|[데이터베이스](https://velog.io/tags/데이터베이스)|[백엔드](https://velog.io/tags/백엔드)|[코딩테스트](https://velog.io/tags/코딩테스트)|
 |----|----|----|----|----|----|
