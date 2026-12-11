@@ -2,7 +2,7 @@
 
 released at 2026-01-13 16:36:36 KST
 
-updated at 2026-12-09 03:04:22 KST
+updated at 2026-12-11 01:38:56 KST
 
 |[code-server](https://velog.io/tags/code-server)|[docker](https://velog.io/tags/docker)|[docker compose](https://velog.io/tags/docker-compose)|[mac](https://velog.io/tags/mac)|[vscode](https://velog.io/tags/vscode)|
 |----|----|----|----|----|
