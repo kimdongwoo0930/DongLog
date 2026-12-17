@@ -2,7 +2,7 @@
 
 released at 2026-03-11 22:55:26 KST
 
-updated at 2026-12-16 13:44:11 KST
+updated at 2026-12-17 22:53:58 KST
 
 
 > 🙋 이 글에서 다루는 것들
